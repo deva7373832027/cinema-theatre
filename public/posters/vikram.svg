@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0%" stop-color="#09090b"/>
+      <stop offset="55%" stop-color="#450a0a"/>
+      <stop offset="100%" stop-color="#dc2626"/>
+    </linearGradient>
+    <radialGradient id="crimson" cx="50%" cy="38%" r="48%">
+      <stop offset="0%" stop-color="#ef4444" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="600" fill="url(#bg)"/>
+  <rect width="400" height="600" fill="url(#crimson)"/>
+  <!-- Shattered Glass Shards -->
+  <polygon points="50,110 110,140 70,185" fill="#fca5a5" fill-opacity="0.25"/>
+  <polygon points="310,90 360,130 300,165" fill="#fca5a5" fill-opacity="0.25"/>
+  <!-- Tactical Agent Silhouette -->
+  <path d="M130 600 L150 305 L125 265 L178 228 C176 194 185 170 202 170 C222 170 232 194 228 228 L280 265 L255 310 L275 600 Z" fill="#09090b"/>
+  <!-- Red Muzzle Spark -->
+  <circle cx="295" cy="285" r="14" fill="#fef08a"/>
+  <circle cx="295" cy="285" r="34" fill="#ef4444" fill-opacity="0.45"/>
+</svg>

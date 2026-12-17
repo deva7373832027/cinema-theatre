@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0%" stop-color="#050b14"/>
+      <stop offset="50%" stop-color="#083344"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <radialGradient id="ice" cx="50%" cy="40%" r="48%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#050b14" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="600" fill="url(#bg)"/>
+  <rect width="400" height="600" fill="url(#ice)"/>
+  <!-- Pine silhouettes -->
+  <polygon points="0,600 45,350 90,600" fill="#04121c"/>
+  <polygon points="310,600 355,340 400,600" fill="#04121c"/>
+  <!-- Action Hero Silhouette -->
+  <path d="M140 600 L158 310 L135 260 L178 230 C175 195 186 170 205 170 C225 170 236 195 232 230 L270 265 L245 315 L265 600 Z" fill="#030712"/>
+  <!-- Glowing Ice Axe -->
+  <path d="M250 265 L320 210 L335 230 L265 280 Z" fill="#67e8f9"/>
+  <!-- Snow & Embers -->
+  <g fill="#a5f3fc" fill-opacity="0.75">
+    <circle cx="80" cy="120" r="3"/><circle cx="150" cy="90" r="2"/><circle cx="290" cy="140" r="3.5"/>
+    <circle cx="320" cy="310" r="2.5"/><circle cx="95" cy="290" r="2"/>
+  </g>
+</svg>
